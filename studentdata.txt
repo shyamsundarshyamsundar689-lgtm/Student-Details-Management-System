@@ -1,0 +1,6 @@
+name            register No     Department      Class           Mark       Attendance  
+shyam           101             cs              bca             678        89.0        
+arun            102             cs              bca             789        89.0        
+shyam           101             cs              bca             678        89.0        
+gopi            222             cs              bca             890        89.0        
+navin           104             cs              bca             567        67.0        
